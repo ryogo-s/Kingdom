@@ -1,0 +1,687 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a1a;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  color: #fcfad9;
+}
+
+/* === ヘッダーエリア === */
+
+header {
+  width: 100%;
+  height: 7rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: relative;
+  z-index: 200;
+  background: transparent;
+}
+
+.left-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0.5rem;
+}
+
+.left-content a {
+  height: 100%;
+}
+
+.left-content img {
+  height: 100%;
+}
+
+/* === ナビゲーションメニュー === */
+.right-content {
+  position: relative;
+  z-index: 101;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  color: #fcfad9;
+  font-family: 'Vollkorn SC', serif;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #e3b04b;
+}
+
+
+/* === body制御 === */
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.main-content {
+  padding: 2rem;
+  flex: 1;
+}
+
+
+/* === ページ共通制御 === */
+.page-title {
+  font-size: 2.5rem;
+  color: #e3b04b;
+  text-align: center;
+  margin: 3rem auto 5rem;
+  border-bottom: 2px solid #e3b04b;
+  display: table;
+  font-family: 'Vollkorn SC', serif;
+}
+
+.page-title-img {
+  width: 30%;
+  margin: auto;
+}
+
+.page-title-img img {
+  width: 100%;
+}
+
+.section-title {
+  color: #e3b04b;
+  font-size: 1.8rem;
+  text-align: center;
+  letter-spacing: 0.15em;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #e3b04b;
+  padding-bottom: 0.5rem;
+}
+
+/* === index.html === */
+
+.main-visual {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+.main-visual video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  z-index: -1;
+}
+
+.look-at-link {
+  text-align: center;
+}
+
+.look-at {
+  display: inline-block;
+  padding: 0.6rem 2.6rem;
+  border: 1px solid #e3b04b;
+  color: #e3b04b;
+  text-decoration: none;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+.look-at:hover {
+  background-color: #e3b04b;
+  color: #1a1a1a;
+}
+
+.introduction {
+  margin: 4rem auto;
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+
+.introduction-img {
+  max-width: 900px;
+  margin: 0 auto
+}
+
+.introduction-img img {
+  width: 100%;
+}
+
+.introduction p {
+  font-size: 1.2rem;
+  line-height: 2;
+  letter-spacing: 0.05rem;
+  margin: 2rem auto;
+  max-width: 900px;
+}
+
+.news-area {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 2rem;
+}
+
+.trailer {
+  max-width: 900px;
+  margin: 5rem auto;
+  text-align: center;
+}
+
+.trailer-movie {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.trailer p {
+  margin: 2rem auto;
+  line-height: 2.5;
+}
+
+.flexbox-sns {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.cast-area {
+  margin-top: 4rem;
+  text-align: center;
+  line-height: 2.5;
+  font-size: 1.25rem;
+}
+
+.character-area {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 2rem;
+}
+
+.char-highlight {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.char-card {
+  position: relative;
+  width: calc(100% / 3);
+  overflow: hidden;
+  text-decoration: none;
+  border: 2px solid #333;
+}
+
+.char-card img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.char-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(26, 26, 26, 0.8);
+  /* 黒背景半透明 */
+  padding: 0.5rem;
+}
+
+.char-info h3 {
+  font-size: 1.2rem;
+  color: #e3b04b;
+  margin: 0;
+}
+
+.char-info p {
+  font-size: 0.85rem;
+  margin: 0.3rem 0 0;
+  color: #fcfad9;
+}
+
+/* hoverでズーム感 */
+.char-card:hover img {
+  transform: scale(1.1);
+}
+
+
+.credit {
+  margin: 1rem 0;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.small {
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.sns {
+  max-width: 900px;
+  margin: 3rem auto;
+}
+
+.sns .flexbox-sns .box a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #e3b04b;
+  padding: 1rem;
+  color: #e3b04b;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.sns .flexbox-sns .box a:hover {
+  background-color: #e3b04b;
+  color: #1a1a1a;
+}
+
+.sns .flexbox-sns .box i {
+  font-size: 2.5rem;
+}
+
+.past-series {
+  width: 900px;
+  margin: 3rem auto;
+}
+
+.series-title {
+  color: #e3b04b;
+  text-align: center;
+}
+
+.series {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.opus {
+  width: calc(100% / 3);
+  gap: 2rem;
+}
+
+.opus img {
+  width: 100%;
+}
+
+.footer-nav {
+  width: 900px;
+  margin: 3rem auto;
+}
+
+.center-content {
+  height: 7rem;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.center-content img {
+  height: 100%;
+}
+
+.center-nav {
+  display: flex;
+  justify-content: center;
+}
+
+/* === story.html === */
+
+.story-area {
+  background-image: url(../img/bg.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.story-section {
+  padding: 3rem 2rem;
+  line-height: 1.9;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.story-title {
+  font-size: 2rem;
+  color: #e3b04b;
+  border-left: 6px solid #e3b04b;
+  padding-left: 1rem;
+  margin-bottom: 2rem;
+  letter-spacing: 0.05em;
+}
+
+.story-section p {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+  text-align: justify;
+  line-height: 2.5;
+}
+
+.story-section strong {
+  color: #e3b04b;
+  font-weight: bold;
+}
+
+.catch-copy {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #e3b04b;
+  text-align: center;
+  margin: 2rem 0;
+  padding: 1rem 2rem;
+  background: #2a2a2a;
+  border-left: 5px solid #e3b04b;
+  border-right: 5px solid #e3b04b;
+}
+
+.closing-line {
+  font-style: italic;
+  font-size: 1.05rem;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.character-area {
+  width: 70%;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+
+/* === character.html === */
+
+.tabs {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tab-labels {
+  display: flex;
+}
+
+.tab-labels label {
+  flex: 1;
+  padding: 0.7em 1em 0.5em;
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+  border-bottom: 3px solid transparent;
+}
+
+.tab-labels .tab1 {
+  background: rgba(0, 68, 204, 0.6);
+}
+
+.tab-labels .tab2 {
+  background: rgba(139, 58, 58, 0.3);
+}
+
+
+
+.tabs input {
+  display: none;
+}
+
+.tab-content {
+  display: none;
+  padding: 1em;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-top: none;
+}
+
+#tab1:checked~.tab-labels label[for="tab1"] {
+  color: #e3b04b;
+  border-bottom-color: #e3b04b;
+}
+
+#tab2:checked~.tab-labels label[for="tab2"] {
+  color: #e3b04b;
+  border-bottom-color: #e3b04b;
+}
+
+#tab1:checked~#content1 {
+  display: block;
+}
+
+#tab2:checked~#content2 {
+  display: block;
+}
+
+
+.correlation {
+  text-align: center;
+}
+
+.correlation img {
+  width: 100%;
+}
+
+.text-img {
+  display: flex;
+  align-items: stretch;
+  gap: 1.5rem;
+  margin: 3rem 0;
+}
+
+.img {
+  width: 30%;
+}
+
+.img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.text {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.text h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #e3b04b;
+  border-bottom: 2px solid #e3b04b;
+  padding-bottom: 0.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.text h2 .cast {
+  font-size: 1rem;
+  margin-left: 0.5rem;
+}
+
+.img-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  width: 100%;
+  align-items: center;
+}
+
+.img-area img {
+  width: calc(100% / 6);
+}
+
+.relation-title {
+  font-size: 1.5rem;
+  color: #e3b04b;
+  margin: 2rem 0 1rem 0;
+  text-align: center;
+  padding-bottom: 0.3rem;
+}
+
+
+/* === news.html === */
+
+.news-section {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #1a1a1a;
+  border: 3px solid #333;
+}
+
+.news-title {
+  color: #e3b04b;
+  font-size: 1.8rem;
+  text-align: center;
+  font-family: "serif";
+  letter-spacing: 0.15em;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #e3b04b;
+  padding-bottom: 0.5rem;
+}
+
+.news-list {
+  margin: 0;
+  padding: 0;
+}
+
+.news-list li {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px dotted #e3b04b;
+  padding: 1rem 0;
+  list-style: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.news-list li:last-child {
+  border-bottom: none;
+}
+
+.label {
+  display: inline-block;
+  width: 90px;
+  text-align: center;
+  border: 2px solid #e3b04b;
+  color: #e3b04b;
+  padding: 4px 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  flex-shrink: 0;
+  margin-right: 1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+time {
+  font-weight: bold;
+  color: #e3b04b;
+  flex-shrink: 0;
+  margin-right: 1rem;
+}
+
+.news-list a {
+  flex-grow: 1;
+  min-width: 0;
+  text-decoration: none;
+}
+
+.news-list p {
+  margin: 0;
+  color: #fcfad9;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.news-list p:hover {
+  color: #e3b04b;
+}
+
+.badge {
+  display: inline-block;
+  width: 60px;
+  text-align: center;
+  color: #8B0000;
+  font-size: 0.9rem;
+  border: 1px solid #8B0000;
+  padding: 4px 8px;
+  line-height: 1;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+
+.badge:empty {
+  border: none;
+  padding: 0;
+}
+
+
+/* === フッターエリア === */
+footer {
+  width: 100%;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+#back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #e3b04b;
+  color: #1a1a1a;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: "Noto Serif JP", serif;
+  cursor: pointer;
+  border: 3px solid #5c4a1f;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease-in-out;
+}
+
+
+#back-to-top:hover {
+  background-color: #1a1a1a;
+  color: #e3b04b;
+}
+
+/*
+TODO: 色を関数化する
+*/
